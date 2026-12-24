@@ -1,0 +1,6096 @@
+{
+ "version": 1,
+ "about": "What mail servers announce before anyone signs in. Many servers announce more after sign-in, so a missing feature is \"not announced\", not \"not supported\".",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://emails.help/mail-server-features",
+ "checked": "2026-12-24",
+ "totals": {
+  "providers": 77,
+  "servers": 208,
+  "answered": 196
+ },
+ "providers": [
+  {
+   "slug": "aol",
+   "name": "AOL Mail",
+   "domains": [
+    "aol.com"
+   ],
+   "guide": "https://emails.help/aol-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.aol.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=41697280",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "OBJECTID",
+      "PARTIAL",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "UIDONLY",
+      "UIDPLUS",
+      "UNSELECT",
+      "X-MSG-EXT",
+      "X-UIDONLY",
+      "XYMHIGHESTMODSEQ"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-03"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.aol.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "IMPLEMENTATION JPOP-0.1",
+      "TOP",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-17"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.aol.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 41697280"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-17"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "att",
+   "name": "AT&T Mail",
+   "domains": [
+    "att.net",
+    "sbcglobal.net",
+    "bellsouth.net",
+    "pacbell.net",
+    "prodigy.net",
+    "ameritech.net",
+    "currently.com",
+    "flash.net",
+    "nvbell.net",
+    "snet.net",
+    "swbell.net",
+    "wans.net"
+   ],
+   "guide": "https://emails.help/att-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mail.att.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=41697280",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "OBJECTID",
+      "PARTIAL",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "UIDONLY",
+      "UIDPLUS",
+      "UNSELECT",
+      "X-MSG-EXT",
+      "X-UIDONLY",
+      "XYMHIGHESTMODSEQ"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-04-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "inbound.att.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "EXPIRE-NEVER",
+      "IMPLEMENTATION JPOP-0.1",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-04-22"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mail.att.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 41697280"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-04-21"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "bell-mail",
+   "name": "Bell Mail",
+   "domains": [
+    "bell.net",
+    "sympatico.ca"
+   ],
+   "guide": "https://emails.help/bell-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.bell.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "IMAP4REV1",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Entrust Limited",
+      "expires": "2027-04-17"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pophm.sympatico.ca",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "EXPIRE NEVER",
+      "PIPELINING",
+      "RESP_CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Entrust Limited",
+      "expires": "2027-04-17"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtphm.sympatico.ca",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DELIVERBY 300",
+      "DSN",
+      "PIPELINING",
+      "SIZE 78643200"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Entrust Limited",
+      "expires": "2027-04-17"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "bluewin",
+   "name": "Bluewin Mail",
+   "domains": [
+    "bluewin.ch",
+    "bluemail.ch"
+   ],
+   "guide": "https://emails.help/bluewin/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imaps.bluewin.ch",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "SwissSign AG",
+      "expires": "2027-02-25"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3s.bluewin.ch",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "SwissSign AG",
+      "expires": "2027-02-25"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtpauths.bluewin.ch",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 26214400"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "SwissSign AG",
+      "expires": "2027-06-10"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "bt-email",
+   "name": "BT Email",
+   "domains": [
+    "btinternet.com",
+    "btopenworld.com"
+   ],
+   "guide": "https://emails.help/bt-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.btinternet.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "ID",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SORT=DISPLAY",
+      "STARTTLS",
+      "THREAD=ORDEREDSUBJECT",
+      "THREAD=REFERENCES",
+      "UIDPLUS",
+      "X-FIRSTLINE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-29"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.btinternet.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "EXPIRE NEVER",
+      "PIPELINING",
+      "RESP_CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-29"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.btinternet.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DELIVERBY 300",
+      "DSN",
+      "PIPELINING",
+      "SIZE 41943040",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-29"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "centurylink",
+   "name": "CenturyLink Email",
+   "domains": [
+    "centurylink.net",
+    "centurytel.net",
+    "clds.net",
+    "coastalnow.net",
+    "cochill.net",
+    "cswnet.com",
+    "elpasotel.net",
+    "embarqmail.com",
+    "emadisonriver.com",
+    "emadisonriver.net",
+    "gallatinriver.net",
+    "grics.net",
+    "gulftel.com",
+    "madisonriver.biz",
+    "mebtel.net",
+    "qwest.net"
+   ],
+   "guide": "https://emails.help/centurylink/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.centurylink.net",
+     "port": 993,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "EAI_AGAIN"
+     }
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.centurylink.net",
+     "port": 995,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "EAI_AGAIN"
+     }
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.centurylink.net",
+     "port": 587,
+     "security": "starttls",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "EAI_AGAIN"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "cox",
+   "name": "Cox Email (Yahoo)",
+   "domains": [
+    "cox.net"
+   ],
+   "guide": "https://emails.help/cox-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mail.yahoo.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=41697280",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "OBJECTID",
+      "PARTIAL",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "UIDONLY",
+      "UIDPLUS",
+      "UNSELECT",
+      "X-MSG-EXT",
+      "X-UIDONLY",
+      "XYMHIGHESTMODSEQ"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-24"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.mail.yahoo.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "EXPIRE-NEVER",
+      "IMPLEMENTATION JPOP-0.1",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-10"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mail.yahoo.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 41697280"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-17"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "dreamhost",
+   "name": "DreamHost Email",
+   "domains": [],
+   "guide": "https://emails.help/dreamhost/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.dreamhost.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-05"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.dreamhost.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-05"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.dreamhost.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 40960000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-05"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "earthlink",
+   "name": "EarthLink",
+   "domains": [
+    "earthlink.net",
+    "mindspring.com",
+    "peoplepc.com"
+   ],
+   "guide": "https://emails.help/earthlink/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.earthlink.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=CRAM-MD5",
+      "AUTH=EL-TAC",
+      "AUTH=EL-VOICE",
+      "CHILDREN",
+      "ID",
+      "IMAP4",
+      "IMAP4REV1",
+      "LITERAL+",
+      "NO_ATOMIC_RENAME",
+      "QUOTA",
+      "SORT",
+      "STARTTLS",
+      "THREAD=ORDEREDSUBJECT",
+      "THREAD=REFERENCES",
+      "UIDPLUS",
+      "UNSELECT",
+      "X-COUNT",
+      "X-MOVE"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-25"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.earthlink.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "APOP",
+      "PASS",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtpauth.earthlink.net",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "BINARYMIME",
+      "CHUNKING",
+      "HELP",
+      "PIPELINING",
+      "SIZE 52428800"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-23"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "eastlink",
+   "name": "Eastlink Mail",
+   "domains": [
+    "eastlink.ca"
+   ],
+   "guide": "https://emails.help/eastlink/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.eastlink.ca",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ACL",
+      "AUTH=PLAIN",
+      "BINARY",
+      "CATENATE",
+      "CHILDREN",
+      "CONTEXT=SEARCH",
+      "CONTEXT=SORT",
+      "ENABLE",
+      "ESEARCH",
+      "ESORT",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "NAMESPACE",
+      "QUOTA",
+      "SASL-IR",
+      "SORT",
+      "THREAD=ORDEREDSUBJECT",
+      "THREAD=REFERENCES",
+      "UIDPLUS",
+      "UNSELECT",
+      "URLAUTH",
+      "WITHIN"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-11"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.eastlink.ca",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=PLAIN",
+      "IMPLEMENTATION MMP-8.1P0.28 JUL 27 2026",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-11"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.eastlink.ca",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENHANCEDSTATUSCODES",
+      "HELP",
+      "OK",
+      "SIZE"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-11"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "eclipso",
+   "name": "eclipso Mail",
+   "domains": [
+    "eclipso.de",
+    "eclipso.at",
+    "eclipso.ch",
+    "eclipso.eu",
+    "eclipso.it",
+    "eclipso.es",
+    "eclipso.be",
+    "eclipso.dk"
+   ],
+   "guide": "https://emails.help/eclipso/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.eclipso.de",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "IDLE",
+      "IMAP4REV1",
+      "QUOTA",
+      "XAPPLEPUSHSERVICE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-01-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.eclipso.de",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-01-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.eclipso.de",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "SIZE 78643200"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-01-01"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "email-it",
+   "name": "Email.it",
+   "domains": [
+    "email.it"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "in.email.it",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-01-27"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.email.it",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-01-28"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "out.email.it",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 31457280",
+      "SMTPUTF8",
+      "VRFY"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-23"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "ewe-mail",
+   "name": "EWE Mail",
+   "domains": [
+    "ewe.net",
+    "ewetel.net",
+    "teleos-web.de"
+   ],
+   "guide": "https://emails.help/ewe-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.ewe.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-18"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.ewe.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-15"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.ewe.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 52428800"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-04"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "fastmail",
+   "name": "Fastmail",
+   "domains": [
+    "fastmail.com"
+   ],
+   "guide": "https://emails.help/fastmail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.fastmail.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CONDSTORE",
+      "CREATE-SPECIAL-USE",
+      "ENABLE",
+      "IDLE",
+      "IMAP4",
+      "IMAP4REV1",
+      "IMAP4REV2",
+      "LIST-EXTENDED",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "QRESYNC",
+      "SASL-IR",
+      "SORT",
+      "SPECIAL-USE",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-11"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.fastmail.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "EXPIRE NEVER",
+      "LOGIN-DELAY 0",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-11"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.fastmail.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 71000000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-11"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "free-fr",
+   "name": "Free Mail (France)",
+   "domains": [
+    "free.fr"
+   ],
+   "guide": "https://emails.help/free-fr/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.free.fr",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "IMAP4REV1",
+      "LOGIN-REFERRALS",
+      "X-NETSCAPE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-02-28"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.free.fr",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=CRAM-MD5",
+      "AUTH=DIGEST-MD5",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 78643200",
+      "SMTPUTF8",
+      "VRFY"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-02-28"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "freenet-mail",
+   "name": "freenet Mail",
+   "domains": [
+    "freenet.de"
+   ],
+   "guide": "https://emails.help/freenet-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mx.freenet.de",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-02-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mx.freenet.de",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-02-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mx.freenet.de",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "HELP",
+      "LIMITS MAILMAX=10 RCPTMAX=100",
+      "SIZE 209715200",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-02-21"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "frontier",
+   "name": "Frontier Mail",
+   "domains": [
+    "frontier.com",
+    "frontiernet.net",
+    "citilink.net",
+    "epix.net",
+    "gvni.com",
+    "newnorth.net"
+   ],
+   "guide": "https://emails.help/frontier-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "pop3",
+     "host": "pop3.frontier.com",
+     "port": 995,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "timeout"
+     }
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.frontier.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 36350634",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-06-25"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "gandi-mail",
+   "name": "Gandi Mail",
+   "domains": [],
+   "guide": "https://emails.help/gandi-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.gandi.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Gandi",
+      "expires": "2027-02-06"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.gandi.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Gandi",
+      "expires": "2027-02-06"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.gandi.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 35651584",
+      "VRFY"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Gandi",
+      "expires": "2027-02-06"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "gmail",
+   "name": "Gmail",
+   "domains": [
+    "gmail.com"
+   ],
+   "guide": "https://emails.help/gmail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.gmail.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=PLAIN-CLIENTTOKEN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "NAMESPACE",
+      "QUOTA",
+      "SASL-IR",
+      "UNSELECT",
+      "X-GM-EXT-1",
+      "XLIST",
+      "XYZZY"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Google Trust Services",
+      "expires": "2027-02-22"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.gmail.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "EXPIRE 0",
+      "LOGIN-DELAY 300",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER",
+      "X-GOOGLE-RICO"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Google Trust Services",
+      "expires": "2027-02-22"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.gmail.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=PLAIN-CLIENTTOKEN",
+      "AUTH=XOAUTH",
+      "AUTH=XOAUTH2",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "LIMITS MAILMAX=1000 RCPTMAX=100",
+      "PIPELINING",
+      "SIZE 35882577",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Google Trust Services",
+      "expires": "2027-02-22"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "gmx",
+   "name": "GMX",
+   "domains": [
+    "gmx.com"
+   ],
+   "guide": "https://emails.help/gmx/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.gmx.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL-",
+      "MOVE",
+      "NAMESPACE",
+      "SASL-IR",
+      "SORT",
+      "SPECIAL-USE",
+      "THREAD=ORDEREDSUBJECT",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-03-19"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.gmx.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "IMPLEMENTATION TRINITY",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-03-19"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.gmx.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "SIZE 141557760"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-03-19"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "gmx-net",
+   "name": "GMX (gmx.net)",
+   "domains": [
+    "gmx.net",
+    "gmx.de",
+    "gmx.at",
+    "gmx.ch"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.gmx.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL-",
+      "MOVE",
+      "NAMESPACE",
+      "SASL-IR",
+      "SORT",
+      "SPECIAL-USE",
+      "THREAD=ORDEREDSUBJECT",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-04-28"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.gmx.net",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "SIZE 141557760"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-04-28"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "godaddy",
+   "name": "GoDaddy Professional Email",
+   "domains": [],
+   "guide": "https://emails.help/godaddy-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.secureserver.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "NAMESPACE",
+      "UIDPLUS",
+      "UNSELECT"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Starfield Technologies",
+      "expires": "2027-06-03"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtpout.secureserver.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "HELP",
+      "OK",
+      "PIPELINING",
+      "SIZE 30000000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Starfield Technologies",
+      "expires": "2027-06-03"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "hetzner-mail",
+   "name": "Hetzner Managed Email",
+   "domains": [],
+   "guide": "https://emails.help/hetzner-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.your-server.de",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-05-14"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.your-server.de",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-05-14"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.your-server.de",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "ETRN",
+      "HELP",
+      "PIPECONNECT",
+      "PIPELINING",
+      "SIZE 104857600"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-05-14"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "hostinger-email",
+   "name": "Hostinger Email",
+   "domains": [],
+   "guide": "https://emails.help/hostinger-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.hostinger.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-01-16"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.hostinger.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-01-16"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.hostinger.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "BURL IMAP",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 48811212"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-01-16"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "hover-mail",
+   "name": "Hover Email",
+   "domains": [],
+   "guide": "https://emails.help/hover-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.hover.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-13"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.hover.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "STLS",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-13"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.hover.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 36700160"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-13"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "icloud",
+   "name": "iCloud Mail",
+   "domains": [
+    "icloud.com"
+   ],
+   "guide": "https://emails.help/icloud-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mail.me.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=ATOKEN",
+      "AUTH=ATOKEN2",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "IMAP4",
+      "IMAP4REV1",
+      "SASL-IR",
+      "XAPPLEPUSHSERVICE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Apple Inc.",
+      "expires": "2027-02-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mail.me.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=ATOKEN",
+      "AUTH=ATOKEN2",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=WETOKEN",
+      "AUTH=WSTOKEN",
+      "AUTH=XOAUTH2",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 28319744",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Apple Inc.",
+      "expires": "2027-01-07"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "inbox-lv",
+   "name": "Inbox.lv",
+   "domains": [
+    "inbox.lv"
+   ],
+   "guide": "https://emails.help/inbox-lv/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.inbox.lv",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ATENATE",
+      "AUTH=PLAIN",
+      "BINARY",
+      "C",
+      "CHILDREN",
+      "COMPRESS=DEFLATE",
+      "CONDSTORE",
+      "CREATE-SPECIAL-USE",
+      "ESEARCH",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-SUBSCRIBED",
+      "LITERAL+",
+      "MULTIAPPEND",
+      "NAMESPACE",
+      "QRESYNC",
+      "QUOTA",
+      "SCAN",
+      "SORT",
+      "SORT=DISPLAY",
+      "SORT=MODSEQ",
+      "SPECIAL-USE",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.inbox.lv",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "EXPIRE",
+      "LOGIN-DELAY",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.inbox.lv",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "SIZE 59900000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-02"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "infomaniak",
+   "name": "Infomaniak Mail",
+   "domains": [],
+   "guide": "https://emails.help/infomaniak/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.infomaniak.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "QUOTA",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-28"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.infomaniak.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "LAST",
+      "PIPELINING",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-28"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.infomaniak.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-28"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "init7",
+   "name": "Init7 Mail",
+   "domains": [
+    "init7.net"
+   ],
+   "guide": "https://emails.help/init7/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imaps.init7.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-14"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtps.init7.net",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 51200000",
+      "VRFY"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-14"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "interia",
+   "name": "Interia Mail",
+   "domains": [
+    "interia.pl"
+   ],
+   "guide": "https://emails.help/interia/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "poczta.interia.pl",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "NAMESPACE",
+      "STARTTLS",
+      "UIDPLUS",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-23"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "poczta.interia.pl",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-23"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "poczta.interia.pl",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 157286400",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-23"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "juno",
+   "name": "Juno",
+   "domains": [
+    "juno.com"
+   ],
+   "guide": "https://emails.help/juno/server-settings",
+   "servers": [
+    {
+     "protocol": "pop3",
+     "host": "pop.juno.com",
+     "port": 995,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "refused"
+     }
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.juno.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=CRAM-MD5",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "HELP",
+      "SIZE"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GoDaddy.com",
+      "expires": "2027-02-11"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "libero-mail",
+   "name": "Libero Mail",
+   "domains": [
+    "libero.it"
+   ],
+   "guide": "https://emails.help/libero-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imapmail.libero.it",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-25"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.libero.it",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "HELP",
+      "OK",
+      "SIZE 50000000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-25"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "mail-com",
+   "name": "mail.com",
+   "domains": [
+    "mail.com"
+   ],
+   "guide": "https://emails.help/mail-com/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mail.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL-",
+      "MOVE",
+      "NAMESPACE",
+      "SASL-IR",
+      "SORT",
+      "SPECIAL-USE",
+      "THREAD=ORDEREDSUBJECT",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-29"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.mail.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "IMPLEMENTATION TRINITY",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-29"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mail.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "SIZE 141557760"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-29"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "mail-de",
+   "name": "mail.de",
+   "domains": [
+    "mail.de"
+   ],
+   "guide": "https://emails.help/mail-de/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mail.de",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "NAMESPACE",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-14"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.mail.de",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-14"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mail.de",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 160000000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-14"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "mail-ee",
+   "name": "Mail.ee",
+   "domains": [
+    "mail.ee"
+   ],
+   "guide": "https://emails.help/mail-ee/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.ee",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ATENATE",
+      "AUTH=PLAIN",
+      "BINARY",
+      "C",
+      "CHILDREN",
+      "COMPRESS=DEFLATE",
+      "CONDSTORE",
+      "CREATE-SPECIAL-USE",
+      "ESEARCH",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-SUBSCRIBED",
+      "LITERAL+",
+      "MULTIAPPEND",
+      "NAMESPACE",
+      "QRESYNC",
+      "QUOTA",
+      "SCAN",
+      "SORT",
+      "SORT=DISPLAY",
+      "SORT=MODSEQ",
+      "SPECIAL-USE",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GoGetSSL",
+      "expires": "2027-05-26"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.ee",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "EXPIRE",
+      "LOGIN-DELAY",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GoGetSSL",
+      "expires": "2027-05-26"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.ee",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "SIZE 59900000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GoGetSSL",
+      "expires": "2027-05-26"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "mail-ru",
+   "name": "Mail.ru",
+   "domains": [
+    "mail.ru",
+    "inbox.ru",
+    "list.ru",
+    "bk.ru"
+   ],
+   "guide": "https://emails.help/mail-ru/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mail.ru",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ID",
+      "IMAP4REV1",
+      "LIST-STATUS",
+      "MOVE",
+      "SASL-IR",
+      "UIDPLUS",
+      "UNSELECT",
+      "XLIST"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-10"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.mail.ru",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "EXPIRE NEVER",
+      "IMPLEMENTATION MAIL.RU",
+      "LOGIN-DELAY 120",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-10"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mail.ru",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "DSN",
+      "SIZE 73400320",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Hellenic Academic and Research Institutions CA",
+      "expires": "2027-02-07"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "mailbox-org",
+   "name": "mailbox.org",
+   "domains": [
+    "mailbox.org"
+   ],
+   "guide": "https://emails.help/mailbox-org/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mailbox.org",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-05-19"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3.mailbox.org",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-05-19"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mailbox.org",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 143699726"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-05-19"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "microsoft-365",
+   "name": "Microsoft 365",
+   "domains": [],
+   "guide": "https://emails.help/microsoft-365/smtp-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "outlook.office365.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ID",
+      "IDLE",
+      "IMAP4",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGINDISABLED",
+      "MOVE",
+      "NAMESPACE",
+      "SASL-IR",
+      "UIDPLUS",
+      "UNSELECT"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-07-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "outlook.office365.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=XOAUTH2",
+      "TOP",
+      "UIDL"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-07-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.office365.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=XOAUTH2",
+      "BINARYMIME",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 157286400",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-07-02"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "migadu",
+   "name": "Migadu",
+   "domains": [],
+   "guide": "https://emails.help/migadu/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.migadu.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "IMAP4REV1",
+      "IMAP4REV2",
+      "LITERAL-",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-01-18"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.migadu.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=PLAIN",
+      "IMPLEMENTATION SORA-POP3-PROXY",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-01-19"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.migadu.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 52428800",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-07"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "namecheap-private-email",
+   "name": "Namecheap Private Email",
+   "domains": [],
+   "guide": "https://emails.help/namecheap-private-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.privateemail.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "SSL Corporation",
+      "expires": "2027-05-09"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.privateemail.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "SSL Corporation",
+      "expires": "2027-05-09"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.privateemail.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "BURL IMAP",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 83886080",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "SSL Corporation",
+      "expires": "2027-05-09"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "netease-126",
+   "name": "NetEase Mail (126.com)",
+   "domains": [
+    "126.com"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.126.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=71680000",
+      "AUTH=XOAUTH2",
+      "ID",
+      "IMAP4REV1",
+      "LITERAL+",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "STARTTLS",
+      "UIDPLUS",
+      "X-CM-EXT-1",
+      "XAPPLEPUSHSERVICE",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-02-18"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.126.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "COREMAIL 1UXR2XKJ7KG0XKI17XGRU7I0S8FY2U3UJ8CZ28X1UUUUU7IC2I0Y2UFAR58GUCA0XDRUUUUJ",
+      "ID",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-02-18"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "netease-163",
+   "name": "NetEase Mail (163.com)",
+   "domains": [
+    "163.com"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.163.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=71680000",
+      "AUTH=XOAUTH2",
+      "ID",
+      "IMAP4REV1",
+      "LITERAL+",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "STARTTLS",
+      "UIDPLUS",
+      "X-CM-EXT-1",
+      "XAPPLEPUSHSERVICE",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-04-11"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.163.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ID",
+      "LANG",
+      "PIPELINING",
+      "STLS",
+      "TOP",
+      "UIDL",
+      "USER",
+      "UTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-04-11"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.163.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "COREMAIL 1UXR2XKJ7KG0XKI17XGRU7I0S8FY2U3UJ8CZ28X1UUUUU7IC2I0Y2URS8MXRUCA0XDRUUUUJ",
+      "ID",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-04-11"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "netease-yeah",
+   "name": "NetEase Mail (yeah.net)",
+   "domains": [
+    "yeah.net"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.yeah.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=71680000",
+      "AUTH=XOAUTH2",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "STARTTLS",
+      "UIDPLUS",
+      "X-CM-EXT-1",
+      "XAPPLEPUSHSERVICE",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-02-28"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.yeah.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "COREMAIL 1UXR2XKJ7KG0XKI17XGRU7I0S8FY2U3UJ8CZ28X1UUUUU7IC2I0Y2UFBPHDYUCA0XDRUUUUJ",
+      "ID",
+      "SMTPUTF8",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-02-28"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "netzero",
+   "name": "NetZero",
+   "domains": [
+    "netzero.com",
+    "netzero.net"
+   ],
+   "guide": "https://emails.help/netzero/server-settings",
+   "servers": [
+    {
+     "protocol": "pop3",
+     "host": "pop.netzero.com",
+     "port": 995,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "refused"
+     }
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.netzero.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=CRAM-MD5",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "HELP",
+      "SIZE"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GoDaddy.com",
+      "expires": "2027-07-01"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "optimum",
+   "name": "Optimum Email",
+   "domains": [
+    "optimum.net"
+   ],
+   "guide": "https://emails.help/optimum-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.optimum.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SORT=DISPLAY",
+      "STARTTLS",
+      "THREAD=ORDEREDSUBJECT",
+      "THREAD=REFERENCES",
+      "UIDPLUS",
+      "X-FIRSTLINE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-05-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.optimum.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "EXPIRE NEVER",
+      "PIPELINING",
+      "RESP_CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-05-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.optimum.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DELIVERBY 300",
+      "DSN",
+      "SIZE 104857600"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-05-21"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "orange-mail",
+   "name": "Orange Mail",
+   "domains": [
+    "orange.fr",
+    "wanadoo.fr"
+   ],
+   "guide": "https://emails.help/orange-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.orange.fr",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-06-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.orange.fr",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-06-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.orange.fr",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENHANCEDSTATUSCODES",
+      "HELP",
+      "OK",
+      "PIPELINING",
+      "SIZE 46000000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-10"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "outlook",
+   "name": "Outlook.com",
+   "domains": [
+    "outlook.com",
+    "hotmail.com",
+    "live.com"
+   ],
+   "guide": "https://emails.help/outlook/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "outlook.office365.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ID",
+      "IDLE",
+      "IMAP4",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGINDISABLED",
+      "MOVE",
+      "NAMESPACE",
+      "SASL-IR",
+      "UIDPLUS",
+      "UNSELECT"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-07-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "outlook.office365.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=XOAUTH2",
+      "TOP",
+      "UIDL"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-07-02"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp-mail.outlook.com",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=XOAUTH2",
+      "BINARYMIME",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 157286400",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-07-02"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "post-luxembourg",
+   "name": "POST Luxembourg",
+   "domains": [
+    "pt.lu"
+   ],
+   "guide": "https://emails.help/post-luxembourg/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.pt.lu",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "IMAP4",
+      "IMAP4REV1",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-12"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.pt.lu",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-12"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.pt.lu",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 36000000"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-12"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "posteo",
+   "name": "Posteo",
+   "domains": [
+    "posteo.de",
+    "posteo.com",
+    "posteo.net",
+    "posteo.us",
+    "posteo.at",
+    "posteo.ch",
+    "posteo.co.uk"
+   ],
+   "guide": "https://emails.help/posteo/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "posteo.de",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-24"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "posteo.de",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-24"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "posteo.de",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 143602323",
+      "VRFY"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-24"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "purelymail",
+   "name": "Purelymail",
+   "domains": [
+    "purelymail.com"
+   ],
+   "guide": "https://emails.help/purelymail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.purelymail.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ANNOTATION",
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "COMPRESS=DEFLATE",
+      "CONDSTORE",
+      "ENABLE",
+      "ESEARCH",
+      "ESORT",
+      "I18NLEVEL=1",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "QRESYNC",
+      "RIGHTS=",
+      "SASL-IR",
+      "SEARCHRES",
+      "SORT",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-04"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3.purelymail.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "PIPELINING",
+      "STLS",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-04"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.purelymail.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 51200000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-04"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "qq-mail",
+   "name": "QQ Mail",
+   "domains": [
+    "qq.com",
+    "vip.qq.com",
+    "foxmail.com"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.qq.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ID",
+      "IDLE",
+      "IMAP4",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "SASL-IR",
+      "UIDPLUS",
+      "XAPPLEPUSHSERVICE",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-05-09"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.qq.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "DELE",
+      "LIST",
+      "LOGIN-DELAY 60",
+      "NOOP",
+      "QQLIST",
+      "QQRETR",
+      "QQUIDL",
+      "QQXRETR",
+      "RETR",
+      "RSET",
+      "STAT",
+      "TOP",
+      "UIDL",
+      "USER",
+      "XOAUTH2"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-05-09"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.qq.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH",
+      "AUTH=XOAUTH2",
+      "MAILCOMPRESS",
+      "PIPELINING",
+      "SIZE 73400320",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert, Inc.",
+      "expires": "2027-05-09"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "runbox",
+   "name": "Runbox",
+   "domains": [
+    "runbox.com",
+    "runbox.no",
+    "rbx.run",
+    "rbx.email",
+    "offshore.rocks",
+    "mailhouse.biz"
+   ],
+   "guide": "https://emails.help/runbox/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.runbox.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "IDLE",
+      "IMAP4REV1",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "THREAD=ORDEREDSUBJECT",
+      "THREAD=REFERENCES",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.runbox.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.runbox.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "HELP",
+      "PIPELINING",
+      "PIPE_CONNECT",
+      "SIZE 136314880"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-21"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "seznam",
+   "name": "Seznam Email",
+   "domains": [
+    "seznam.cz"
+   ],
+   "guide": "https://emails.help/seznam/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.seznam.cz",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "I18NLEVEL=1",
+      "ID",
+      "IMAP4REV1",
+      "MOVE",
+      "SASL-IR",
+      "SORT",
+      "UIDPLUS",
+      "UNSELECT",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-04"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3.seznam.cz",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "LOGIN-DELAY 300",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-04"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.seznam.cz",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 52428800"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-04"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "sfr-mail",
+   "name": "SFR Mail",
+   "domains": [
+    "sfr.fr",
+    "neuf.fr",
+    "cegetel.net",
+    "9online.fr"
+   ],
+   "guide": "https://emails.help/sfr-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.sfr.fr",
+     "port": 993,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "timeout"
+     }
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.sfr.fr",
+     "port": 995,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "timeout"
+     }
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.sfr.fr",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 20971520"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-17"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "sky-email",
+   "name": "Sky Yahoo Mail",
+   "domains": [
+    "sky.com"
+   ],
+   "guide": "https://emails.help/sky-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.tools.sky.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=41697280",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "OBJECTID",
+      "PARTIAL",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "UIDONLY",
+      "UIDPLUS",
+      "UNSELECT",
+      "X-MSG-EXT",
+      "X-UIDONLY",
+      "XYMHIGHESTMODSEQ"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-02-27"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.tools.sky.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "EXPIRE-NEVER",
+      "IMPLEMENTATION JPOP-0.1",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-02-27"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.tools.sky.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 41697280"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-27"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "soverin",
+   "name": "Soverin",
+   "domains": [
+    "soverin.net"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.soverin.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-01-03"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.soverin.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 73400320"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-01-03"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "spectrum-brighthouse",
+   "name": "Spectrum Email (Bright House)",
+   "domains": [
+    "brighthouse.com",
+    "bak.rr.com",
+    "bham.rr.com",
+    "cfl.rr.com",
+    "emore.rr.com",
+    "eufala.rr.com",
+    "indy.rr.com",
+    "mi.rr.com",
+    "panhandle.rr.com",
+    "tampabay.rr.com"
+   ],
+   "guide": "https://emails.help/spectrum-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.brighthouse.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ID",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SORT=DISPLAY",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GlobalSign nv-sa",
+      "expires": "2027-04-23"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.brighthouse.com",
+     "port": 587,
+     "security": "starttls",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "refused"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "spectrum-charter",
+   "name": "Spectrum Email (Charter)",
+   "domains": [
+    "spectrum.net",
+    "charter.net",
+    "bresnan.net"
+   ],
+   "guide": "https://emails.help/spectrum-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mobile.charter.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ID",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SORT=DISPLAY",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GlobalSign nv-sa",
+      "expires": "2027-05-15"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mobile.charter.net",
+     "port": 587,
+     "security": "starttls",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "timeout"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "spectrum-twc",
+   "name": "Spectrum Email (Roadrunner / TWC)",
+   "domains": [
+    "twc.com",
+    "roadrunner.com",
+    "*.rr.com"
+   ],
+   "guide": "https://emails.help/spectrum-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.twc.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ID",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SORT=DISPLAY",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GlobalSign nv-sa",
+      "expires": "2027-04-23"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mail.twc.com",
+     "port": 587,
+     "security": "starttls",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "refused"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "startmail",
+   "name": "StartMail",
+   "domains": [
+    "startmail.com"
+   ],
+   "guide": "https://emails.help/startmail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.startmail.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-19"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.startmail.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 39321600",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-02-19"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "strato-mail",
+   "name": "STRATO Mail",
+   "domains": [],
+   "guide": "https://emails.help/strato-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.strato.de",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=104857600",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SPECIAL-USE",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-01-17"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3.strato.de",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=SASL",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-01-17"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.strato.de",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DELIVERBY",
+      "ENHANCEDSTATUSCODES",
+      "HELP",
+      "LIMITS RCPTMAX=1000 MAILMAX=1000",
+      "PIPELINING",
+      "REQUIRETLS",
+      "SIZE 104857600"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-01-17"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "suddenlink",
+   "name": "Suddenlink Email (Optimum)",
+   "domains": [
+    "suddenlink.net"
+   ],
+   "guide": "https://emails.help/optimum-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.suddenlink.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SORT=DISPLAY",
+      "STARTTLS",
+      "THREAD=ORDEREDSUBJECT",
+      "THREAD=REFERENCES",
+      "UIDPLUS",
+      "X-FIRSTLINE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-05-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.suddenlink.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "EXPIRE NEVER",
+      "PIPELINING",
+      "RESP_CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-05-21"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.suddenlink.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DELIVERBY 300",
+      "DSN",
+      "SIZE 104857600"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-05-21"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "talktalk",
+   "name": "TalkTalk Mail (incl. Pipex)",
+   "domains": [
+    "talktalk.net",
+    "pipex.com",
+    "dsl.pipex.com",
+    "dial.pipex.com"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mail.talktalk.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "NAMESPACE",
+      "QUOTA",
+      "SASL-IR",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-15"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mail.talktalk.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-15"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.talktalk.net",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "BURL IMAP",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 104857600"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-02-07"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "telia-mail",
+   "name": "Telia Mail",
+   "domains": [
+    "telia.com"
+   ],
+   "guide": "https://emails.help/telia-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "mailin.telia.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=CRAM-MD5",
+      "AUTH=DIGEST-MD5",
+      "AUTH=PLAIN",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "SORT=DISPLAY",
+      "THREAD=ORDEREDSUBJECT",
+      "THREAD=REFERENCES",
+      "UIDPLUS",
+      "X-FIRSTLINE"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Telia Company AB",
+      "expires": "2027-03-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "mailin.telia.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=CRAM-MD5",
+      "AUTH=PLAIN",
+      "EXPIRE NEVER",
+      "PIPELINING",
+      "RESP_CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Telia Company AB",
+      "expires": "2027-03-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "mailout.telia.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=CRAM-MD5",
+      "AUTH=DIGEST-MD5",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "DSN",
+      "PIPELINING",
+      "SIZE 78643200",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Telia Company AB",
+      "expires": "2027-03-01"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "telstra-mail",
+   "name": "Telstra Mail",
+   "domains": [
+    "telstra.com",
+    "bigpond.com",
+    "bigpond.net.au"
+   ],
+   "guide": "https://emails.help/telstra-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.telstra.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR",
+      "SPECIAL-USE"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-06-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.telstra.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-06-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.telstra.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHUNKING",
+      "DSN",
+      "HELP",
+      "PIPECONNECT",
+      "PIPELINING",
+      "SIZE 31457280"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-06-01"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "tiscali-mail",
+   "name": "Tiscali Mail (Italy)",
+   "domains": [
+    "tiscali.it"
+   ],
+   "guide": "https://emails.help/tiscali-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.tiscali.it",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=CRAM-MD5",
+      "AUTH=DIGEST-MD5",
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "IMAP4REV1",
+      "NAMESPACE",
+      "QUOTA",
+      "SORT",
+      "UIDPLUS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-03-10"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.tiscali.it",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=CRAM-MD5",
+      "AUTH=DIGEST-MD5",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-03-10"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.tiscali.it",
+     "port": 465,
+     "security": "ssl",
+     "features": null,
+     "tls": null,
+     "certificate": null,
+     "checked": null,
+     "last_try": {
+      "date": "2026-12-24",
+      "error": "refused"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ukr-net",
+   "name": "UKR.NET",
+   "domains": [
+    "ukr.net"
+   ],
+   "guide": "https://emails.help/ukr-net/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.ukr.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "NAMESPACE",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-29"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.ukr.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "ENHANCEDSTATUSCODES",
+      "HELP",
+      "LIMITS MAILMAX=50 RCPTMAX=100",
+      "PIPELINING",
+      "SIZE 26214400",
+      "XUNMTA UKHRW62TPYEA6LS89FDJFLBB2E6TJS-TP2JYCRL5TXSWUQVT-3OXWGTMY9CPJ7ROL8JMBYZ2782GVY4HA6C5-JL73KFOSFB4RUQKDLGD37LNXEYFY1GZL2RX:V6ATLGI97IVOE_QY"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-29"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "verizon",
+   "name": "Verizon.net (AOL Mail)",
+   "domains": [
+    "verizon.net"
+   ],
+   "guide": "https://emails.help/verizon-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.aol.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=41697280",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "OBJECTID",
+      "PARTIAL",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "UIDONLY",
+      "UIDPLUS",
+      "UNSELECT",
+      "X-MSG-EXT",
+      "X-UIDONLY",
+      "XYMHIGHESTMODSEQ"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-03"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop.verizon.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "IMPLEMENTATION JPOP-0.1",
+      "TOP",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-04-22"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.verizon.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 41697280"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-06-03"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "virgilio-mail",
+   "name": "Virgilio Mail",
+   "domains": [
+    "virgilio.it"
+   ],
+   "guide": "https://emails.help/virgilio-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "in.virgilio.it",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-19"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "out.virgilio.it",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "HELP",
+      "OK",
+      "SIZE 50000000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-06-19"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "virgin-media-email",
+   "name": "Virgin Media Mail",
+   "domains": [
+    "virginmedia.com",
+    "blueyonder.co.uk",
+    "virgin.net",
+    "ntlworld.com"
+   ],
+   "guide": "https://emails.help/virgin-media-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.virginmedia.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "COMPRESS=DEFLATE",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-25"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3.virginmedia.com",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "STLS",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-25"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.virginmedia.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHUNKING",
+      "DSN",
+      "HELP",
+      "LIMITS MAILMAX=20 RCPTMAX=100",
+      "PIPECONNECT",
+      "PIPELINING",
+      "SIZE 83886080",
+      "SMTPUTF8",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-25"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "vivaldi-mail",
+   "name": "Vivaldi Webmail",
+   "domains": [
+    "vivaldi.net"
+   ],
+   "guide": "https://emails.help/vivaldi-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.vivaldi.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-14"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3.vivaldi.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-14"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.vivaldi.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHUNKING",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "ETRN",
+      "PIPELINING",
+      "SIZE 36700160",
+      "SMTPUTF8"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Let's Encrypt",
+      "expires": "2027-03-13"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "web-de",
+   "name": "WEB.DE",
+   "domains": [
+    "web.de"
+   ],
+   "guide": null,
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.web.de",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL-",
+      "MOVE",
+      "NAMESPACE",
+      "QUOTA",
+      "SASL-IR",
+      "SORT",
+      "SPECIAL-USE",
+      "THREAD=ORDEREDSUBJECT",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-04-28"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.web.de",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "SIZE 141557760"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Deutsche Telekom Security GmbH",
+      "expires": "2027-04-28"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "windstream",
+   "name": "Windstream (Kinetic) Email",
+   "domains": [
+    "windstream.net"
+   ],
+   "guide": "https://emails.help/windstream-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.windstream.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ACL",
+      "AUTH=PLAIN",
+      "BINARY",
+      "CATENATE",
+      "CHILDREN",
+      "CONDSTORE",
+      "ENABLE",
+      "ESEARCH",
+      "ESORT",
+      "I18NLEVEL=1",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL+",
+      "MULTIAPPEND",
+      "NAMESPACE",
+      "QRESYNC",
+      "QUOTA",
+      "RIGHTS=EKTX",
+      "SASL-IR",
+      "SEARCHRES",
+      "SORT",
+      "THREAD=ORDEREDSUBJECT",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-17"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.windstream.net",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "ENHANCEDSTATUSCODES",
+      "HELP",
+      "PIPELINING",
+      "SIZE 30000000"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-17"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "xfinity",
+   "name": "Xfinity Email (Comcast)",
+   "domains": [
+    "comcast.net"
+   ],
+   "guide": "https://emails.help/xfinity-email/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.comcast.net",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "LOGIN-REFERRALS",
+      "SASL-IR"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "pop3",
+     "host": "pop3.comcast.net",
+     "port": 995,
+     "security": "ssl",
+     "features": [
+      "AUTH-RESP-CODE",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CAPA",
+      "PIPELINING",
+      "RESP-CODES",
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-04-01"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.comcast.net",
+     "port": 587,
+     "security": "starttls",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "HELP",
+      "OK",
+      "SIZE 36700160"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-03-04"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "yahoo",
+   "name": "Yahoo Mail",
+   "domains": [
+    "yahoo.com"
+   ],
+   "guide": "https://emails.help/yahoo-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.mail.yahoo.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "APPENDLIMIT=41697280",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "OBJECTID",
+      "PARTIAL",
+      "SASL-IR",
+      "SPECIAL-USE",
+      "UIDONLY",
+      "UIDPLUS",
+      "UNSELECT",
+      "X-MSG-EXT",
+      "X-UIDONLY",
+      "XYMHIGHESTMODSEQ"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-02-24"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.mail.yahoo.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=OAUTHBEARER",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 41697280"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-03-17"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "yandex",
+   "name": "Yandex Mail",
+   "domains": [
+    "yandex.com"
+   ],
+   "guide": "https://emails.help/yandex-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.yandex.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "ENABLE",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LITERAL+",
+      "MOVE",
+      "NAMESPACE",
+      "UIDPLUS",
+      "UNSELECT",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GlobalSign nv-sa",
+      "expires": "2027-03-13"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.yandex.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "8BITMIME",
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "DSN",
+      "ENHANCEDSTATUSCODES",
+      "PIPELINING",
+      "SIZE 53477376",
+      "STARTTLS"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "GlobalSign nv-sa",
+      "expires": "2027-03-14"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "slug": "zoho",
+   "name": "Zoho Mail",
+   "domains": [
+    "zoho.com",
+    "zohomail.com"
+   ],
+   "guide": "https://emails.help/zoho-mail/server-settings",
+   "servers": [
+    {
+     "protocol": "imap",
+     "host": "imap.zoho.com",
+     "port": 993,
+     "security": "ssl",
+     "features": [
+      "ACL",
+      "AUTH=PLAIN",
+      "AUTH=XOAUTH2",
+      "CHILDREN",
+      "CONDSTORE",
+      "ESEARCH",
+      "ID",
+      "IDLE",
+      "IMAP4REV1",
+      "LIST-EXTENDED",
+      "LIST-STATUS",
+      "LITERAL-",
+      "MOVE",
+      "NAMESPACE",
+      "SASL-IR",
+      "UIDPLUS",
+      "UNSELECT",
+      "WITHIN",
+      "XLIST"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-29"
+     },
+     "checked": "2026-12-24"
+    },
+    {
+     "protocol": "smtp",
+     "host": "smtp.zoho.com",
+     "port": 465,
+     "security": "ssl",
+     "features": [
+      "AUTH=LOGIN",
+      "AUTH=PLAIN",
+      "SIZE 32505856"
+     ],
+     "tls": "TLSv1.3",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-01-29"
+     },
+     "checked": "2026-12-24"
+    }
+   ]
+  }
+ ],
+ "changes": []
+}
