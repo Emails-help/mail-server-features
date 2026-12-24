@@ -1,0 +1,24 @@
+name: Daily check
+on:
+  schedule: [{ cron: "17 4 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: check }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - run: node src/run.js
+      - name: Save the result
+        run: |
+          git config user.name "Emails.help"
+          git config user.email "contact@emails.help"
+          git add data/features.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Server check $(date -u +%F)"
+          git push
