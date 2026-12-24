@@ -1,0 +1,1204 @@
+{
+ "version": 1,
+ "providers": [
+  {
+   "slug": "aol",
+   "name": "AOL Mail",
+   "domains": [
+    "aol.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.aol.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.aol.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.aol.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/aol-mail/server-settings"
+  },
+  {
+   "slug": "att",
+   "name": "AT&T Mail",
+   "domains": [
+    "att.net",
+    "sbcglobal.net",
+    "bellsouth.net",
+    "pacbell.net",
+    "prodigy.net",
+    "ameritech.net",
+    "currently.com",
+    "flash.net",
+    "nvbell.net",
+    "snet.net",
+    "swbell.net",
+    "wans.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.mail.att.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "inbound.att.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.mail.att.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/att-mail/server-settings"
+  },
+  {
+   "slug": "centurylink",
+   "name": "CenturyLink Email",
+   "domains": [
+    "centurylink.net",
+    "centurytel.net",
+    "clds.net",
+    "coastalnow.net",
+    "cochill.net",
+    "cswnet.com",
+    "elpasotel.net",
+    "embarqmail.com",
+    "emadisonriver.com",
+    "emadisonriver.net",
+    "gallatinriver.net",
+    "grics.net",
+    "gulftel.com",
+    "madisonriver.biz",
+    "mebtel.net",
+    "qwest.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "mail.centurylink.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.centurylink.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.centurylink.net",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/centurylink/server-settings"
+  },
+  {
+   "slug": "cox",
+   "name": "Cox Email (Yahoo)",
+   "domains": [
+    "cox.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.mail.yahoo.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.mail.yahoo.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.mail.yahoo.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": null
+     }
+    }
+   },
+   "guide": "https://emails.help/cox-email/server-settings"
+  },
+  {
+   "slug": "earthlink",
+   "name": "EarthLink",
+   "domains": [
+    "earthlink.net",
+    "mindspring.com",
+    "peoplepc.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.earthlink.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.earthlink.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtpauth.earthlink.net",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/earthlink/server-settings"
+  },
+  {
+   "slug": "email-it",
+   "name": "Email.it",
+   "domains": [
+    "email.it"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "in.email.it",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.email.it",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "out.email.it",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": "starttls"
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "fastmail",
+   "name": "Fastmail",
+   "domains": [
+    "fastmail.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.fastmail.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.fastmail.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.fastmail.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": "starttls"
+     }
+    }
+   },
+   "guide": "https://emails.help/fastmail/server-settings"
+  },
+  {
+   "slug": "frontier",
+   "name": "Frontier Mail",
+   "domains": [
+    "frontier.com",
+    "frontiernet.net",
+    "citilink.net",
+    "epix.net",
+    "gvni.com",
+    "newnorth.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "pop3": {
+     "host": "pop3.frontier.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.frontier.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/frontier-mail/server-settings"
+  },
+  {
+   "slug": "gmx",
+   "name": "GMX",
+   "domains": [
+    "gmx.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.gmx.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.gmx.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "mail.gmx.com",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true,
+     "alternative": {
+      "port": 465,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": "https://emails.help/gmx/server-settings"
+  },
+  {
+   "slug": "gmx-net",
+   "name": "GMX (gmx.net)",
+   "domains": [
+    "gmx.net",
+    "gmx.de",
+    "gmx.at",
+    "gmx.ch"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.gmx.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "mail.gmx.net",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true,
+     "alternative": {
+      "port": 465,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "gmail",
+   "name": "Gmail",
+   "domains": [
+    "gmail.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.gmail.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.gmail.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.gmail.com",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/gmail/server-settings"
+  },
+  {
+   "slug": "godaddy",
+   "name": "GoDaddy Professional Email",
+   "domains": [],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.secureserver.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtpout.secureserver.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/godaddy-email/server-settings"
+  },
+  {
+   "slug": "juno",
+   "name": "Juno",
+   "domains": [
+    "juno.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "pop3": {
+     "host": "pop.juno.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.juno.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/juno/server-settings"
+  },
+  {
+   "slug": "microsoft-365",
+   "name": "Microsoft 365",
+   "domains": [],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "outlook.office365.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "outlook.office365.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.office365.com",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "netease-126",
+   "name": "NetEase Mail (126.com)",
+   "domains": [
+    "126.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.126.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.126.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 994,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "netease-163",
+   "name": "NetEase Mail (163.com)",
+   "domains": [
+    "163.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.163.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.163.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.163.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 994,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "netease-yeah",
+   "name": "NetEase Mail (yeah.net)",
+   "domains": [
+    "yeah.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.yeah.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.yeah.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 994,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "netzero",
+   "name": "NetZero",
+   "domains": [
+    "netzero.com",
+    "netzero.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "pop3": {
+     "host": "pop.netzero.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.netzero.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/netzero/server-settings"
+  },
+  {
+   "slug": "optimum",
+   "name": "Optimum Email",
+   "domains": [
+    "optimum.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "mail.optimum.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "mail.optimum.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "mail.optimum.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/optimum-email/server-settings"
+  },
+  {
+   "slug": "outlook",
+   "name": "Outlook.com",
+   "domains": [
+    "outlook.com",
+    "hotmail.com",
+    "live.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "outlook.office365.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "outlook.office365.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp-mail.outlook.com",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/outlook/server-settings"
+  },
+  {
+   "slug": "post-luxembourg",
+   "name": "POST Luxembourg",
+   "domains": [
+    "pt.lu"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.pt.lu",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.pt.lu",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.pt.lu",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": "starttls"
+     }
+    }
+   },
+   "guide": "https://emails.help/post-luxembourg/server-settings"
+  },
+  {
+   "slug": "proton",
+   "name": "Proton Mail",
+   "domains": [
+    "proton.me",
+    "protonmail.com"
+   ],
+   "client_access": false,
+   "incoming": null,
+   "outgoing": null,
+   "guide": "https://emails.help/proton-mail/server-settings"
+  },
+  {
+   "slug": "qq-mail",
+   "name": "QQ Mail",
+   "domains": [
+    "qq.com",
+    "vip.qq.com",
+    "foxmail.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.qq.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.qq.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.qq.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": null
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "soverin",
+   "name": "Soverin",
+   "domains": [
+    "soverin.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.soverin.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.soverin.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": "starttls"
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "spectrum-brighthouse",
+   "name": "Spectrum Email (Bright House)",
+   "domains": [
+    "brighthouse.com",
+    "bak.rr.com",
+    "bham.rr.com",
+    "cfl.rr.com",
+    "emore.rr.com",
+    "eufala.rr.com",
+    "indy.rr.com",
+    "mi.rr.com",
+    "panhandle.rr.com",
+    "tampabay.rr.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "mail.brighthouse.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "mail.brighthouse.com",
+     "port": 587,
+     "security": null,
+     "security_documented": false
+    }
+   },
+   "guide": "https://emails.help/spectrum-email/server-settings"
+  },
+  {
+   "slug": "spectrum-charter",
+   "name": "Spectrum Email (Charter)",
+   "domains": [
+    "spectrum.net",
+    "charter.net",
+    "bresnan.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "mobile.charter.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "mobile.charter.net",
+     "port": 587,
+     "security": null,
+     "security_documented": false
+    }
+   },
+   "guide": "https://emails.help/spectrum-email/server-settings"
+  },
+  {
+   "slug": "spectrum-twc",
+   "name": "Spectrum Email (Roadrunner / TWC)",
+   "domains": [
+    "twc.com",
+    "roadrunner.com",
+    "*.rr.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "mail.twc.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "mail.twc.com",
+     "port": 587,
+     "security": null,
+     "security_documented": false
+    }
+   },
+   "guide": "https://emails.help/spectrum-email/server-settings"
+  },
+  {
+   "slug": "suddenlink",
+   "name": "Suddenlink Email (Optimum)",
+   "domains": [
+    "suddenlink.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.suddenlink.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.suddenlink.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.suddenlink.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/optimum-email/server-settings"
+  },
+  {
+   "slug": "talktalk",
+   "name": "TalkTalk Mail (incl. Pipex)",
+   "domains": [
+    "talktalk.net",
+    "pipex.com",
+    "dsl.pipex.com",
+    "dial.pipex.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "mail.talktalk.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "mail.talktalk.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.talktalk.net",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "tuta",
+   "name": "Tuta Mail",
+   "domains": [
+    "tuta.com",
+    "tutanota.com",
+    "tutanota.de",
+    "tutamail.com",
+    "tuta.io",
+    "keemail.me"
+   ],
+   "client_access": false,
+   "incoming": null,
+   "outgoing": null,
+   "guide": "https://emails.help/tuta/server-settings"
+  },
+  {
+   "slug": "verizon",
+   "name": "Verizon.net (AOL Mail)",
+   "domains": [
+    "verizon.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.aol.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.verizon.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.verizon.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/verizon-email/server-settings"
+  },
+  {
+   "slug": "web-de",
+   "name": "WEB.DE",
+   "domains": [
+    "web.de"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.web.de",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.web.de",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true,
+     "alternative": {
+      "port": 465,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": null
+  },
+  {
+   "slug": "windstream",
+   "name": "Windstream (Kinetic) Email",
+   "domains": [
+    "windstream.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.windstream.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.windstream.net",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": null
+     }
+    }
+   },
+   "guide": "https://emails.help/windstream-email/server-settings"
+  },
+  {
+   "slug": "xfinity",
+   "name": "Xfinity Email (Comcast)",
+   "domains": [
+    "comcast.net"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.comcast.net",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop3.comcast.net",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.comcast.net",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true,
+     "alternative": {
+      "port": 465,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": "https://emails.help/xfinity-email/server-settings"
+  },
+  {
+   "slug": "yahoo",
+   "name": "Yahoo Mail",
+   "domains": [
+    "yahoo.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.mail.yahoo.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.mail.yahoo.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": null
+     }
+    }
+   },
+   "guide": "https://emails.help/yahoo-mail/server-settings"
+  },
+  {
+   "slug": "yandex",
+   "name": "Yandex Mail",
+   "domains": [
+    "yandex.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.yandex.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.yandex.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": null
+     }
+    }
+   },
+   "guide": "https://emails.help/yandex-mail/server-settings"
+  },
+  {
+   "slug": "zoho",
+   "name": "Zoho Mail",
+   "domains": [
+    "zoho.com",
+    "zohomail.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.zoho.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.zoho.com",
+     "port": 465,
+     "security": "ssl",
+     "security_documented": true,
+     "alternative": {
+      "port": 587,
+      "security": "starttls"
+     }
+    }
+   },
+   "guide": "https://emails.help/zoho-mail/server-settings"
+  },
+  {
+   "slug": "icloud",
+   "name": "iCloud Mail",
+   "domains": [
+    "icloud.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.mail.me.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.mail.me.com",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true
+    }
+   },
+   "guide": "https://emails.help/icloud-mail/server-settings"
+  },
+  {
+   "slug": "mail-com",
+   "name": "mail.com",
+   "domains": [
+    "mail.com"
+   ],
+   "client_access": true,
+   "incoming": {
+    "imap": {
+     "host": "imap.mail.com",
+     "port": 993,
+     "security": "ssl",
+     "security_documented": true
+    },
+    "pop3": {
+     "host": "pop.mail.com",
+     "port": 995,
+     "security": "ssl",
+     "security_documented": true
+    }
+   },
+   "outgoing": {
+    "smtp": {
+     "host": "smtp.mail.com",
+     "port": 587,
+     "security": "starttls",
+     "security_documented": true,
+     "alternative": {
+      "port": 465,
+      "security": "ssl"
+     }
+    }
+   },
+   "guide": "https://emails.help/mail-com/server-settings"
+  }
+ ]
+}
