@@ -1,0 +1,10 @@
+{
+  "name": "mail-server-features",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "What each email provider's IMAP, POP3 and SMTP servers announce, checked every day.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js", "check": "node src/run.js" },
+  "license": "MIT"
+}
