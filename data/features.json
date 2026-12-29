@@ -3,11 +3,11 @@
  "about": "What mail servers announce before anyone signs in. Many servers announce more after sign-in, so a missing feature is \"not announced\", not \"not supported\".",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "source": "https://emails.help/mail-server-features",
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "totals": {
   "providers": 77,
   "servers": 208,
-  "answered": 193
+  "answered": 191
  },
  "providers": [
   {
@@ -56,7 +56,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-03"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -77,7 +77,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -101,7 +101,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -162,7 +162,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-04-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -187,7 +187,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-04-22"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -211,7 +211,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-04-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -244,19 +244,7 @@
       "issuer": "Entrust Limited",
       "expires": "2027-04-17"
      },
-     "checked": "2026-12-28",
-     "pending": {
-      "since": "2026-12-28",
-      "features": [
-       "AUTH=PLAIN",
-       "IMAP4REV1",
-       "NAMESPACE",
-       "QUOTA",
-       "SORT",
-       "STARTTLS",
-       "UIDPLUS"
-      ]
-     }
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -279,7 +267,7 @@
       "issuer": "Entrust Limited",
       "expires": "2027-04-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -302,7 +290,7 @@
       "issuer": "Entrust Limited",
       "expires": "2027-04-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -339,7 +327,7 @@
       "issuer": "SwissSign AG",
       "expires": "2027-02-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -365,7 +353,7 @@
       "issuer": "SwissSign AG",
       "expires": "2027-02-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -388,7 +376,7 @@
       "issuer": "SwissSign AG",
       "expires": "2027-06-10"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -428,7 +416,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -451,7 +439,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -475,7 +463,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -512,7 +500,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "timeout"
      }
     },
@@ -521,14 +509,19 @@
      "host": "pop.centurylink.net",
      "port": 995,
      "security": "ssl",
-     "features": null,
-     "tls": null,
-     "certificate": null,
-     "checked": null,
-     "last_try": {
-      "date": "2026-12-28",
-      "error": "timeout"
-     }
+     "features": [
+      "TOP",
+      "UIDL",
+      "USER"
+     ],
+     "tls": "TLSv1.2",
+     "certificate": {
+      "valid": true,
+      "problem": null,
+      "issuer": "DigiCert Inc",
+      "expires": "2027-04-14"
+     },
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -540,7 +533,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "ECONNRESET"
      }
     }
@@ -592,7 +585,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-24"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -617,7 +610,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-10"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -641,7 +634,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -674,7 +667,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-05"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -699,7 +692,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-05"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -723,7 +716,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-05"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -769,7 +762,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -790,7 +783,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -814,7 +807,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-23"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -864,7 +857,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -888,7 +881,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -911,11 +904,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-11"
      },
-     "checked": "2026-12-27",
-     "last_try": {
-      "date": "2026-12-28",
-      "error": "refused"
-     }
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -952,9 +941,9 @@
       "valid": true,
       "problem": null,
       "issuer": "Sectigo Limited",
-      "expires": "2027-01-01"
+      "expires": "2027-07-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -971,9 +960,9 @@
       "valid": true,
       "problem": null,
       "issuer": "Sectigo Limited",
-      "expires": "2027-01-01"
+      "expires": "2027-07-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -991,9 +980,9 @@
       "valid": true,
       "problem": null,
       "issuer": "Sectigo Limited",
-      "expires": "2027-01-01"
+      "expires": "2027-07-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1026,9 +1015,9 @@
       "valid": true,
       "problem": null,
       "issuer": "Let's Encrypt",
-      "expires": "2027-01-27"
+      "expires": "2027-03-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1053,7 +1042,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-01-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1080,7 +1069,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-23"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1117,7 +1106,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-18"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1142,7 +1131,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-15"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1167,7 +1156,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1213,7 +1202,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1241,7 +1230,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1265,7 +1254,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1295,7 +1284,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-02-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1324,7 +1313,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-02-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1359,7 +1348,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-02-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1384,7 +1373,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-02-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1407,7 +1396,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-02-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1434,7 +1423,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "timeout"
      }
     },
@@ -1462,7 +1451,7 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-06-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1494,7 +1483,7 @@
       "issuer": "Gandi",
       "expires": "2027-02-06"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1518,7 +1507,7 @@
       "issuer": "Gandi",
       "expires": "2027-02-06"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1543,7 +1532,7 @@
       "issuer": "Gandi",
       "expires": "2027-02-06"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1584,7 +1573,7 @@
       "issuer": "Google Trust Services",
       "expires": "2027-02-22"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1610,7 +1599,7 @@
       "issuer": "Google Trust Services",
       "expires": "2027-02-22"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1639,7 +1628,7 @@
       "issuer": "Google Trust Services",
       "expires": "2027-02-22"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1684,7 +1673,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-03-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1705,7 +1694,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-03-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1725,7 +1714,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-03-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1773,7 +1762,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-04-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1793,7 +1782,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-04-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1825,7 +1814,7 @@
       "issuer": "Starfield Technologies",
       "expires": "2027-06-03"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1848,7 +1837,7 @@
       "issuer": "Starfield Technologies",
       "expires": "2027-06-03"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1881,7 +1870,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-05-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1906,7 +1895,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-05-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -1931,7 +1920,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-05-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -1964,7 +1953,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-01-16"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -1989,7 +1978,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-01-16"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2013,7 +2002,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-01-16"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2046,7 +2035,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-13"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2071,7 +2060,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-13"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2096,7 +2085,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-13"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2130,7 +2119,7 @@
       "issuer": "Apple Inc.",
       "expires": "2027-02-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2161,7 +2150,7 @@
       "issuer": "Apple Inc.",
       "expires": "2027-03-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2214,7 +2203,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2238,7 +2227,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2260,7 +2249,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2291,7 +2280,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2314,7 +2303,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2338,7 +2327,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2373,7 +2362,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2399,7 +2388,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2434,7 +2423,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-23"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2455,7 +2444,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-23"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2478,7 +2467,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-23"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2500,7 +2489,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "refused"
      }
     },
@@ -2524,7 +2513,7 @@
       "issuer": "GoDaddy.com",
       "expires": "2027-02-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2560,7 +2549,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2582,7 +2571,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2627,7 +2616,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2648,7 +2637,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2668,7 +2657,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2704,7 +2693,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2725,7 +2714,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2748,7 +2737,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2801,7 +2790,7 @@
       "issuer": "GoGetSSL",
       "expires": "2027-05-26"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2825,7 +2814,7 @@
       "issuer": "GoGetSSL",
       "expires": "2027-05-26"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2847,7 +2836,7 @@
       "issuer": "GoGetSSL",
       "expires": "2027-05-26"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2886,7 +2875,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-10"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2911,7 +2900,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-10"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -2934,7 +2923,7 @@
       "issuer": "Hellenic Academic and Research Institutions CA",
       "expires": "2027-02-07"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -2972,7 +2961,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-05-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -2999,7 +2988,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-05-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3026,7 +3015,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-05-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3063,7 +3052,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-07-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3082,7 +3071,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-07-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3108,7 +3097,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-07-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3137,7 +3126,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3161,7 +3150,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-20"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3185,7 +3174,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-07"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3218,7 +3207,7 @@
       "issuer": "SSL Corporation",
       "expires": "2027-05-09"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3243,7 +3232,7 @@
       "issuer": "SSL Corporation",
       "expires": "2027-05-09"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3268,7 +3257,7 @@
       "issuer": "SSL Corporation",
       "expires": "2027-05-09"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3306,7 +3295,7 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-02-18"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3330,6 +3319,10 @@
       "expires": "2027-02-18"
      },
      "checked": "2026-12-28",
+     "last_try": {
+      "date": "2026-12-29",
+      "error": "ETIMEDOUT"
+     },
      "pending": {
       "since": "2026-12-28",
       "features": [
@@ -3379,7 +3372,11 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-04-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-28",
+     "last_try": {
+      "date": "2026-12-29",
+      "error": "ETIMEDOUT"
+     }
     },
     {
      "protocol": "pop3",
@@ -3405,7 +3402,11 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-04-11"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-28",
+     "last_try": {
+      "date": "2026-12-29",
+      "error": "ETIMEDOUT"
+     }
     },
     {
      "protocol": "smtp",
@@ -3429,6 +3430,10 @@
       "expires": "2027-04-11"
      },
      "checked": "2026-12-28",
+     "last_try": {
+      "date": "2026-12-29",
+      "error": "ETIMEDOUT"
+     },
      "pending": {
       "since": "2026-12-28",
       "features": [
@@ -3479,7 +3484,11 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-02-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-28",
+     "last_try": {
+      "date": "2026-12-29",
+      "error": "ETIMEDOUT"
+     }
     },
     {
      "protocol": "smtp",
@@ -3504,6 +3513,10 @@
       "expires": "2027-02-28"
      },
      "checked": "2026-12-28",
+     "last_try": {
+      "date": "2026-12-29",
+      "error": "ETIMEDOUT"
+     },
      "pending": {
       "since": "2026-12-28",
       "features": [
@@ -3539,7 +3552,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "refused"
      }
     },
@@ -3563,7 +3576,7 @@
       "issuer": "GoDaddy.com",
       "expires": "2027-07-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3603,7 +3616,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-05-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3626,7 +3639,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-05-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3648,7 +3661,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-05-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3683,7 +3696,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-06-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3708,7 +3721,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-06-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3732,11 +3745,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-10"
      },
-     "checked": "2026-12-27",
-     "last_try": {
-      "date": "2026-12-28",
-      "error": "refused"
-     }
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3777,7 +3786,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-07-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3796,7 +3805,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-07-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3822,7 +3831,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-07-02"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3853,7 +3862,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-12"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3874,7 +3883,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-12"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3896,7 +3905,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-12"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -3937,7 +3946,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-24"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -3962,7 +3971,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-24"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -3987,7 +3996,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-24"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4035,7 +4044,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -4054,7 +4063,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4076,7 +4085,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4118,7 +4127,7 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-05-09"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -4149,7 +4158,7 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-05-09"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4174,7 +4183,7 @@
       "issuer": "DigiCert, Inc.",
       "expires": "2027-05-09"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4215,7 +4224,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -4236,7 +4245,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4260,7 +4269,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4300,7 +4309,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -4325,7 +4334,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4349,7 +4358,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4374,7 +4383,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "timeout"
      }
     },
@@ -4388,7 +4397,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "timeout"
      }
     },
@@ -4414,7 +4423,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4464,7 +4473,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-02-27"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -4489,7 +4498,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-02-27"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4513,7 +4522,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-27"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4549,7 +4558,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4576,7 +4585,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4619,7 +4628,7 @@
       "issuer": "GlobalSign nv-sa",
       "expires": "2027-04-23"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4631,7 +4640,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "refused"
      }
     }
@@ -4669,7 +4678,7 @@
       "issuer": "GlobalSign nv-sa",
       "expires": "2027-05-15"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4681,7 +4690,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "timeout"
      }
     }
@@ -4719,7 +4728,7 @@
       "issuer": "GlobalSign nv-sa",
       "expires": "2027-04-23"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4731,7 +4740,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "refused"
      }
     }
@@ -4768,7 +4777,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4792,7 +4801,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-02-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4831,7 +4840,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-01-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -4855,7 +4864,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-01-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4881,7 +4890,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-01-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -4921,7 +4930,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-05-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -4944,7 +4953,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-05-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -4966,7 +4975,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-05-21"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5007,7 +5016,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-15"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5032,7 +5041,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-15"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5056,7 +5065,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-02-07"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5097,7 +5106,7 @@
       "issuer": "Telia Company AB",
       "expires": "2027-03-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5121,7 +5130,7 @@
       "issuer": "Telia Company AB",
       "expires": "2027-03-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5146,7 +5155,7 @@
       "issuer": "Telia Company AB",
       "expires": "2027-03-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5184,7 +5193,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-06-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5209,7 +5218,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-06-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5235,11 +5244,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-06-01"
      },
-     "checked": "2026-12-26",
-     "last_try": {
-      "date": "2026-12-28",
-      "error": "refused"
-     }
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5274,7 +5279,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-03-10"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5300,7 +5305,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-03-10"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5312,7 +5317,7 @@
      "certificate": null,
      "checked": null,
      "last_try": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "error": "refused"
      }
     }
@@ -5346,7 +5351,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5372,9 +5377,9 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-29"
      },
-     "checked": "2026-12-28",
+     "checked": "2026-12-29",
      "pending": {
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "features": [
        "8BITMIME",
        "AUTH=LOGIN",
@@ -5385,7 +5390,7 @@
        "LIMITS MAILMAX=50 RCPTMAX=100",
        "PIPELINING",
        "SIZE 26214400",
-       "XUNMTA 6VK8K3PDQ--OYVOQ4AFSZJNERGXX25E_17CEIWANNE5OBMYKCVXYBSXMJ6QP80FQNAT9P0AXQYDG5DA7A42OLN-40NZ96TEBMSZ3MAD2CL0PWXOQB1ZQTMMV:K7SRY96ONY7XMVTQ"
+       "XUNMTA HSP0T2FVGZJQOUUTB_6BR1HY3GZQ-LIXKSZKDGR0PBTKB9EFGI6VT-WNZY5NO3L7QCY03FWRC62MB-3XUWUBXYEGUY-F37PXACCCZYF48OQPAIXJBCSJ9MXS:2UXBHRHMIIKPYUUC"
       ]
      }
     }
@@ -5437,7 +5442,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-03"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5458,7 +5463,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-04-22"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5482,7 +5487,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-06-03"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5518,7 +5523,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5540,7 +5545,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-06-19"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5581,7 +5586,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5607,7 +5612,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5635,7 +5640,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-25"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5672,7 +5677,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5699,7 +5704,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5727,7 +5732,7 @@
       "issuer": "Let's Encrypt",
       "expires": "2027-03-13"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5773,7 +5778,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-04-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5793,7 +5798,7 @@
       "issuer": "Deutsche Telekom Security GmbH",
       "expires": "2027-04-28"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5848,7 +5853,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5871,7 +5876,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5908,7 +5913,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "pop3",
@@ -5935,7 +5940,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-04-01"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -5959,7 +5964,7 @@
       "issuer": "Sectigo Limited",
       "expires": "2027-03-04"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -6009,7 +6014,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-02-24"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -6033,7 +6038,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-03-17"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -6072,7 +6077,7 @@
       "issuer": "GlobalSign nv-sa",
       "expires": "2027-03-13"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -6097,7 +6102,7 @@
       "issuer": "GlobalSign nv-sa",
       "expires": "2027-03-14"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -6143,7 +6148,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     },
     {
      "protocol": "smtp",
@@ -6162,7 +6167,7 @@
       "issuer": "DigiCert Inc",
       "expires": "2027-01-29"
      },
-     "checked": "2026-12-28"
+     "checked": "2026-12-29"
     }
    ]
   }
